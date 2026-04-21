@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+h1 {
+  color: white;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#searchInput {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.input-box {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 20px;
+}
+
+#noteInput {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+#colorPicker {
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  background: #ff7b54;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff5722;
+}
+
+#notesContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.note {
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.2s;
+}
+
+.note:hover {
+  transform: scale(1.03);
+}
+
+.note-actions {
+  margin-top: 10px;
+}
+
+.note-actions button {
+  margin-right: 5px;
+}
+
+.pinned {
+  border-left: 5px solid black;
+}
+
+.favorite {
+  border: 2px solid gold;
+}
+
+/* Dark Mode */
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark h1 {
+  color: white;
+}
+
+.dark .note {
+  color: black;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .input-box {
+    flex-direction: column;
+  }
+
+  .top-bar {
+    flex-direction: column;
+  }
+
+  button {
+    width: 100%;
+  }
+}
